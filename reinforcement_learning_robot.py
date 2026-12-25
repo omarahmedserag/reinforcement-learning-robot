@@ -5,7 +5,7 @@
 #
 # Extending the IRLAgent in the week 3 simulation
 #
-# Run with:     python lecture4-simulation.py
+# Run with: python3 reinforcement_learning_robot.py
 #
 # May need following depedencies (if pip is installed):
 #   pip install numpy
